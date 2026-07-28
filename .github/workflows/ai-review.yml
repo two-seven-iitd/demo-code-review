@@ -1,5 +1,4 @@
 name: AI Code Review
-
 on:
   pull_request:
     types: [opened, synchronize]
@@ -12,6 +11,6 @@ jobs:
   review:
     runs-on: ubuntu-latest
     steps:
-      - uses: your-username/ai-pr-reviewer@main
+      - uses: two-seven-iitd/ai-pr-reviewer@v1
         with:
           openrouter_api_key: ${{ secrets.OPENROUTER_API_KEY }}
